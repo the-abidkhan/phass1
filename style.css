@@ -1,0 +1,199 @@
+header{
+    margin: 20px;
+    padding: 10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+ ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    gap: 10px;
+}
+ul li a{
+    text-decoration: none;
+}
+.nav-items a{
+    color:rgb(56, 54, 54)
+}
+.common-btn{
+    background-color: blue;
+    padding: 8px 5px;
+    border-radius: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+.hero-section{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("assets/banner.jpg");
+    background-size: cover;
+    height: 871px;
+    color:white;
+}
+
+.hero-section p{
+    text-align: center;
+    margin-bottom: 370px;
+}
+.hero-section h2{
+    margin-bottom: 27px;
+    font-size: 72px;
+}
+.meet{
+    text-align: center;
+}
+*{
+    font-family: "Inter", sans-serif;
+}
+.speakers h2{
+    text-align: center;
+    margin: 30px 0 ;
+    font-size: 50px;
+}
+.speaker-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.card{
+    border: 1px solid black;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+ .card img{
+    border-radius: 10px 10px 0 0 ;
+ }
+ .tag{
+    font-size: smaller;
+    color: #2563EB;
+ }
+ .padding{
+    padding-left: 20px;
+    padding-bottom: 20px;
+ }
+ .padding h3{
+    padding: 10px 0;
+ }
+ .padding p{
+    font-size: 12px;
+    color:#575757  ;
+ }
+ *{
+    font-family: "Inter", sans-serif;
+}
+.types{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.plan-name{
+    color: #888888;
+}
+.pro-plan-name{
+    color: #93C5FD;
+}
+.per-person{
+    color: #888888;
+}
+.standard-features{
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.pro-features{
+    color:#FFFFFF;
+    background-color: #0D1B2A ;
+    border: 1px solid #858a91;
+    border-radius: 12px;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.team-features{
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 30px;
+    width: 320px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.hr{
+    background-color: #E5E7EB;
+}
+.pricing h1, .pricing p{
+    text-align: center;
+}
+.pricing-end-alart{
+    font-size: 10px;
+}
+.features span, .features h3{
+    margin: 0px;
+}
+.plan-name{
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.price{
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.standard-btn{
+    width: 100%;
+    padding: 12px;
+    color: #2563EB ;
+    border: 1 px;
+    border-radius: 8px;
+    border-color: #2563EB;
+    font-weight: bold;
+    cursor: pointer;
+}
+.pro-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: #2563EB;
+    color: rgb(223, 223, 228) ;
+    border: 1 px;
+    border-radius: 8px;
+    border-color: rgb(80, 80, 231);
+    font-weight: bold;
+    cursor: pointer;
+}
+.team-btn{
+    width: 100%;
+    padding: 12px;
+    color: #0D1B2A ;
+    border: 1 px;
+    border-radius: 8px;
+    border-color: black;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+ul {
+    color: #333333;
+    list-style: none;
+    padding-left: 20px;
+}
+
+ul li::before {
+    content: "•";
+    color: #2563EB;
+    font-size: 20px;
+    margin-right: 8px;
+}
+.pro-ul{
+    color: #FFFFFF;
+    list-style: none;
+    padding-left: 20px;
+}
